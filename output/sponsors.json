@@ -1,0 +1,148 @@
+{
+  "players": [
+    {
+      "name": "Alex Gibb",
+      "home": "ST Tyres",
+      "away": "Gary and Fiona Forman"
+    },
+    {
+      "name": "Angus Robbie",
+      "home": "Longside Social Club",
+      "away": "CK Travel Trade"
+    },
+    {
+      "name": "Alexander Johnston",
+      "home": null,
+      "away": null
+    },
+    {
+      "name": "Bryan Hay",
+      "home": "Dave Smith Loyal RFC Fraserburgh",
+      "away": "Solasta Aesthetics"
+    },
+    {
+      "name": "Callan Gray",
+      "home": "Buchan’s Taxis",
+      "away": "Rauridh Munro"
+    },
+    {
+      "name": "Flynn McKay",
+      "home": "Watermill Coaches",
+      "away": null
+    },
+    {
+      "name": "Fraser Stewart",
+      "home": "The Three Sisters LH584",
+      "away": "Gray and Adams"
+    },
+    {
+      "name": "Jake Garden",
+      "home": "Bill Cowie",
+      "away": null
+    },
+    {
+      "name": "Jamie Maclellan",
+      "home": "The Three Sisters LH584",
+      "away": "Gray and Adams"
+    },
+    {
+      "name": "Joe Barbour",
+      "home": "Bill Cowie",
+      "away": "Nieve Bellany"
+    },
+    {
+      "name": "Joshua Hawkins",
+      "home": "Ian Barbour",
+      "away": "Jim and Yvonne Morrice"
+    },
+    {
+      "name": "Kieran Simpson",
+      "home": "Bill Cowie",
+      "away": "North General Trades"
+    },
+    {
+      "name": "Lewis Duncan",
+      "home": "Jamie Buchan",
+      "away": "Manor Property Solutions"
+    },
+    {
+      "name": "Liam Strachan",
+      "home": "Melz Mosaics",
+      "away": "S13 Marine Services"
+    },
+    {
+      "name": "Logan Watt",
+      "home": "Crimond Garage",
+      "away": null
+    },
+    {
+      "name": "Paul Young",
+      "home": "Lewis Thomson",
+      "away": null
+    },
+    {
+      "name": "Rodrigo Vitols",
+      "home": "BRAIDLAND",
+      "away": null
+    },
+    {
+      "name": "Ross Aitken",
+      "home": "Alfie and Jack Gray",
+      "away": null
+    },
+    {
+      "name": "Ryan Sargent",
+      "home": "AMP Heating & Plumbing Services",
+      "away": "AMP Heating & Plumbing Services"
+    },
+    {
+      "name": "Scott Barbour",
+      "home": "Turriff Jewellers",
+      "away": "CK Travel Trade"
+    },
+    {
+      "name": "Sean Butcher",
+      "home": "Martin and Graeme Moir",
+      "away": "K Leys Family"
+    },
+    {
+      "name": "Will Sim",
+      "home": "Ocean Vision BF190",
+      "away": "Vision V BF191"
+    }
+  ],
+  "staff": [
+    {
+      "name": "Mark Cowie",
+      "sponsor": "Gray and Adams"
+    },
+    {
+      "name": "James Duthie",
+      "sponsor": "Gray and Adams"
+    },
+    {
+      "name": "Alex Mair",
+      "sponsor": "Jock Smith and Nick Forman"
+    },
+    {
+      "name": "Anthony Sherlock",
+      "sponsor": "Mike McLean"
+    },
+    {
+      "name": "Derek Strachan",
+      "sponsor": "Abi, Ellie, and Eva Gray"
+    },
+    {
+      "name": "Edward Flinn",
+      "sponsor": "Mike McLean"
+    },
+    {
+      "name": "Sarah Robertson",
+      "sponsor": "Callum Milne"
+    },
+    {
+      "name": "Dr Gayle Noble",
+      "sponsor": "L&H Car Transporters"
+    }
+  ]
+}

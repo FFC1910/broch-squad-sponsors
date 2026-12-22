@@ -1,6 +1,11 @@
 {
   "players": [
     {
+      "name": "Aaron Fraser",
+      "home": null,
+      "away": null
+    },
+    {
       "name": "Aidan Sopel",
       "home": null,
       "away": null
@@ -29,6 +34,11 @@
       "name": "Callan Gray",
       "home": "Buchan’s Taxis",
       "away": "Rauridh Munro"
+    },
+    {
+      "name": "Dylan Robertson",
+      "home": null,
+      "away": null
     },
     {
       "name": "Flynn McKay",
@@ -74,6 +84,11 @@
       "name": "Lewis Duncan",
       "home": "Jamie Buchan",
       "away": "Manor Property Solutions"
+    },
+    {
+      "name": "Liam Gordon",
+      "home": null,
+      "away": null
     },
     {
       "name": "Liam Strachan",
@@ -124,6 +139,11 @@
       "name": "Will Sim",
       "home": "Ocean Vision BF190",
       "away": "Vision V BF191"
+    },
+    {
+      "name": "Willie West",
+      "home": null,
+      "away": null
     }
   ],
   "staff": [

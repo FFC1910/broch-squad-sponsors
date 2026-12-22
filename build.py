@@ -133,11 +133,10 @@ def render(data):
 
     d.text((156, 62), TITLE, font=font(56, True), fill=WHITE, anchor="lm")
     d.text((158, 108), "Fraserburgh FC players and backroom staff", font=font(20), fill=GREY, anchor="lm")
-    free = count_available(data)
-    if free:
+    if count_available(data):
         d.rounded_rectangle((RIGHT - 330, 30, RIGHT, 118), 12, fill=RED)
-        d.text((RIGHT - 165, 60), f"{free} SPONSORSHIP{'S' if free != 1 else ''}", font=font(25, True), fill=WHITE, anchor="mm")
-        d.text((RIGHT - 165, 92), f"AVAILABLE  |  {PRICE}", font=font(20, True), fill=WHITE, anchor="mm")
+        d.text((RIGHT - 165, 57), "SPONSORSHIPS AVAILABLE", font=font(21, True), fill=WHITE, anchor="mm")
+        d.text((RIGHT - 165, 90), PRICE, font=font(27, True), fill=WHITE, anchor="mm")
 
     staff_rows = (len(data["staff"]) + 1) // 2
     head, gap = 32, 12 if staff_rows else 0

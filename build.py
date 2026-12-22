@@ -129,7 +129,6 @@ def render(data):
     img = Image.open(ASSETS / "background.png").convert("RGB").resize((W, H))
     img = Image.blend(img, Image.new("RGB", (W, H), BLACK), 0.15)
     glow(img, "badge.png", (LEFT, 14), 114, 45)
-    glow(img, "main_sponsor.png", (-LEFT, 994), 72)
     d = ImageDraw.Draw(img)
 
     d.text((156, 62), TITLE, font=font(56, True), fill=WHITE, anchor="lm")
@@ -187,7 +186,7 @@ def render(data):
             cell(x0, x0 + 256, ry, p["name"], True)
             cell(x0 + 256, x1, ry, p["sponsor"])
 
-    d.text((LEFT, 1016), "TO SPONSOR A PLAYER OR COACH", font=font(20, True), fill=WHITE, anchor="lm")
+    d.text((LEFT, 1016), "TO SPONSOR A PLAYER OR MEMBER OF STAFF", font=font(20, True), fill=WHITE, anchor="lm")
     d.text((LEFT, 1046), CONTACT, font=font(22), fill=WHITE, anchor="lm")
     return img
 

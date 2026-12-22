@@ -1,6 +1,11 @@
 {
   "players": [
     {
+      "name": "Aidan Sopel",
+      "home": null,
+      "away": null
+    },
+    {
       "name": "Alex Gibb",
       "home": "ST Tyres",
       "away": "Gary and Fiona Forman"
